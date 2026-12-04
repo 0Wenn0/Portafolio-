@@ -59,7 +59,7 @@ const workEs: WorkItem[] = [
   {
     title: "Observatorio de mentoría BécALAS",
     kind: "UX/UI · Accesibilidad",
-    line: "Micrositio para mi grupo de mentoradas de BécALAS 2026: misiones, metas SMART y un astrolabio descargable. 0 violaciones en axe-core.",
+    line: "Micrositio y tres presentaciones interactivas para mi mentoría BécALAS 2026: metas SMART, rutas personalizadas con becas y una skill de Gemini para CV y entrevistas. 0 violaciones en axe-core.",
     image: "/lab/becalas-observatory.jpg",
     imageAlt: "Portada del micrositio con un cielo nocturno, estrellas y un cometa",
     href: "https://becalas-observatory.vercel.app",
@@ -151,7 +151,7 @@ const workEn: WorkItem[] = [
   {
     title: "BécALAS Mentoring Observatory",
     kind: "UX/UI · Accessibility",
-    line: "Microsite for my BécALAS 2026 mentoring group: missions, SMART goals and a downloadable astrolabe. 0 axe-core violations.",
+    line: "Microsite and three interactive presentations for my BécALAS 2026 mentoring: SMART goals, personalized roadmaps with scholarships and a Gemini skill for CVs and interviews. 0 axe-core violations.",
     image: "/lab/becalas-observatory.jpg",
     imageAlt: "Microsite homepage with a night sky, stars and a comet",
     href: "https://becalas-observatory.vercel.app",
